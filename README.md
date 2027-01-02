@@ -2,19 +2,29 @@
 
 # 👋 Hi, I'm Hari Hara Sudhan
 
-### AI Developer · Automation Builder · Backend Developer
+### Technical Support Engineer · AI & Automation Builder · Systems & Security
 
 <p>
-  Building practical AI assistants, automation systems, backend platforms,
-  browser extensions, and developer tools.
+  Hands-on IT & hardware support engineer building <strong>local AI assistants</strong>,
+  <strong>Python/FastAPI backends</strong>, <strong>security tools</strong>, and
+  <strong>browser extensions</strong> — plus running <a href="https://trident-tech.vercel.app"><strong>Trident</strong></a> for small-business tech & automation.
 </p>
 
 <p>
   <a href="https://trhariharasudhanportfolio.vercel.app">
-    <img src="https://img.shields.io/badge/🌐%20Portfolio-FFC448?style=for-the-badge&logoColor=000000" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/🌐_Portfolio-FFC448?style=for-the-badge&logoColor=000000" alt="Portfolio" />
   </a>
-  <a href="https://github.com/trhariharasudhan">
-    <img src="https://img.shields.io/badge/🐙%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://trhariharasudhanportfolio.vercel.app/resume/Hari-Hara-Sudhan-Resume.pdf">
+    <img src="https://img.shields.io/badge/📄_Resume-1E293B?style=for-the-badge&logoColor=white" alt="Resume" />
+  </a>
+  <a href="https://trident-tech.vercel.app">
+    <img src="https://img.shields.io/badge/⚡_Trident-0F172A?style=for-the-badge&logoColor=white" alt="Trident" />
+  </a>
+  <a href="https://www.linkedin.com/in/trhariharasudhan">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:trhariharasudhan@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=trhariharasudhan&label=Profile%20Views&color=7c3aed&style=for-the-badge" alt="Profile Views" />
 </p>
@@ -22,7 +32,7 @@
 <br />
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=7C3AED&center=true&vCenter=true&width=700&lines=Building+Practical+AI+Systems;Automation+%7C+Backend+%7C+Local+AI;Learning+by+Building+Real+Projects;Turning+Ideas+into+Working+Software"
+  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=7C3AED&center=true&vCenter=true&width=720&lines=Technical+Support+Engineer+%E2%86%92+AI+%26+Automation+Builder;Building+Local+AI%2C+FastAPI+Backends+%26+Security+Tools;9+Months+Lenovo+Support+%7C+103+OEM+Certs+%7C+Pursuing+MCA;Open+to+IT%2FTech+Support+%26+Junior+Python%2FAutomation+Roles"
   alt="Typing animation"
 />
 
@@ -32,28 +42,11 @@
 
 ## 👨‍💻 About Me
 
-I'm an **Independent Developer** focused on building practical software systems
-around **AI, automation, backend development, and developer tooling**.
+I bridge **real-world IT infrastructure support** with **practical software engineering**.
 
-My background as an **IT Support Engineer** gave me hands-on experience with
-technical troubleshooting, hardware and software diagnostics, system issue
-resolution, networking fundamentals, and customer coordination.
-
-Today, I'm applying that systems-oriented mindset to software development —
-building projects, experimenting with local AI, designing backend architectures,
-and continuously learning through real-world implementation.
-
-### What I Do
-
-- 🤖 Build **local AI assistants** and AI-powered developer tools
-- ⚡ Design **automation workflows** for repetitive tasks
-- 🔧 Develop **Python & FastAPI backend systems**
-- 🧠 Experiment with **RAG, vector search, embeddings, and local LLMs**
-- 🐳 Work with **Docker, PostgreSQL, Linux, and API-based architectures**
-- 🌐 Build **browser extensions and productivity tools**
-- 🔒 Explore **systems, networking, and security fundamentals**
-
-> **My approach:** Learn by building, solve real problems, and improve one system at a time.
+- 🛠️ **Support Foundation:** Worked 9 months as a **Technical Support Engineer** (Skypro Technologies — Lenovo Project, Bengaluru), handling 6–8 onsite/remote calls daily (~80 tickets/month), BIOS & OEM diagnostics, hardware replacement, Windows/driver recovery, and earning **103 Lenovo & Motorola product certifications**.
+- 🤖 **What I Build:** Privacy-first **local AI assistants** (Ollama), **real-time web apps** (FastAPI + WebSockets), **security & OS tools** (Debian live-build, Windows audit scripts, phishing protection), and **Chrome/Edge extensions**.
+- 🎓 **Education & Availability:** B.Sc. Computer Science · Pursuing **MCA** (distance learning, exams only) · Available immediately for **full-time roles** (Bengaluru / Chennai / Coimbatore / Remote) and **freelance projects** via [Trident](https://trident-tech.vercel.app).
 
 ---
 
@@ -61,171 +54,140 @@ and continuously learning through real-world implementation.
 
 <table>
 <tr>
-
 <td width="50%" valign="top">
 
-### 🤖 [Grandpa AI Assistant](https://github.com/trhariharasudhan/Grandpa)
+### 🤖 [Grandpa](https://github.com/trhariharasudhan/Grandpa) · [Live Site](https://trhariharasudhan.github.io/Grandpa/)
+*Local-First Windows AI Assistant*
 
-A **local-first personal AI assistant** built for voice interaction,
-application control, screen automation, and productivity workflows on
-Windows systems.
+A privacy-focused AI assistant that runs locally on Windows (terminal & desktop app) with **English, Tamil, and Thanglish** support. Controls apps, files, and system tasks with a permission, confirmation, and audit layer.
 
-**Stack**
-
-`Python` · `Ollama` · `Faster Whisper` · `Windows Automation` · `Local AI`
+`Python` · `TypeScript` · `Rust` · `Ollama` · `Tesseract OCR`
 
 </td>
-
 <td width="50%" valign="top">
 
-### 🧠 [ChronoBot](https://github.com/trhariharasudhan/ChronoBot)
+### 🧭 [MotoCompass](https://github.com/trhariharasudhan/MotoCompass)
+*Real-Time Group Ride Tracker*
 
-A **Retrieval-Augmented Generation (RAG)** chatbot using LangChain and
-vector search for strict, context-aware document querying.
+Privacy-first live location sharing for group motorcycle rides. Share a 6-letter code to view every rider's live position and speed on one map, with SOS, stopped-rider, and fall-behind alerts — zero persistent tracking history.
 
-**Stack**
-
-`TypeScript` · `LangChain` · `RAG` · `FAISS` · `Python` · `REST APIs`
+`Python` · `FastAPI` · `WebSockets` · `JavaScript` · `Leaflet`
 
 </td>
-
 </tr>
 
 <tr>
-
 <td width="50%" valign="top">
 
-### 🎯 [FocusFlow for YouTube](https://github.com/trhariharasudhan/FocusFlow)
+### 🛡️ [TridentOS](https://github.com/trhariharasudhan/TridentOS)
+*Security-First Linux Desktop*
 
-A productivity-focused **Chrome extension** that transforms YouTube into
-a cleaner learning workspace with category filtering, transcript notes,
-and study tools.
+Custom Debian 12 desktop with firewall and AppArmor enabled from first boot, automatic security updates, zero open listening ports, light XFCE UI, and automated ISO boot testing in GitHub Actions (QEMU).
 
-**Stack**
-
-`JavaScript` · `Chrome Extensions API` · `HTML5` · `CSS3` · `Local Storage`
+`Debian live-build` · `Bash` · `XFCE` · `GitHub Actions`
 
 </td>
-
 <td width="50%" valign="top">
 
-### 📄 [FileInqui](https://github.com/trhariharasudhan/FileInqui)
+### 🔍 [WindowsSecurityCheckup](https://github.com/trhariharasudhan/WindowsSecurityCheckup)
+*Read-Only Windows Security Audit*
 
-An intelligent **document query platform** for extracting
-context-aware insights from PDFs, Word documents, and spreadsheets
-using AI-powered search.
+Scans Defender, firewall, Windows Update, UAC, SMBv1, RDP, open ports, and BitLocker, then generates a plain-language report telling you what to fix first — without modifying anything on the system.
 
-**Stack**
-
-`Python` · `NLP` · `Vector Search` · `AI Embeddings`
+`Python` · `PowerShell` · `pytest` · `GitHub Actions`
 
 </td>
-
 </tr>
-</table>
 
----
-
-## 🧩 What I'm Building
-
-<table>
 <tr>
+<td width="50%" valign="top">
 
-<td width="33%" align="center">
+### 🎣 [PhishingLinkChecker](https://github.com/trhariharasudhan/PhishingLinkChecker)
+*Browser Phishing Guard (MV3)*
 
-### 🤖 Local AI
+Chrome & Edge extension that warns before opening suspicious links or entering credentials on look-alike login pages. All checks run 100% locally in the browser with zero external data sharing.
 
-Building assistants and AI workflows around local LLM execution,
-voice interaction, and system automation.
-
-</td>
-
-<td width="33%" align="center">
-
-### ⚡ Automation
-
-Creating tools that reduce repetitive work through desktop,
-browser, API, and workflow automation.
+`JavaScript` · `Chrome Extensions (MV3)` · `Node Test Runner`
 
 </td>
+<td width="50%" valign="top">
 
-<td width="33%" align="center">
+### 🎯 [FocusFlow](https://github.com/trhariharasudhan/FocusFlow)
+*Distraction-Free YouTube Workspace*
 
-### 🏗️ Backend Systems
+Manifest V3 Chrome/Edge extension that removes YouTube Shorts, home feed clutter, recommendations, and comments, turning YouTube into a clean study workspace with local storage.
 
-Designing practical APIs, services, databases, and modular backend
-architectures.
+`JavaScript` · `Chrome Extensions (MV3)` · `IndexedDB`
 
 </td>
-
 </tr>
 </table>
+
+<details>
+<summary><strong>📂 More Projects (RAG, Document AI & Browser Games)</strong></summary>
+
+| Project | Description | Stack |
+|---|---|---|
+| **[ChronoBot](https://github.com/trhariharasudhan/ChronoBot)** | Document-grounded RAG chatbot answering strictly from uploaded files with source citations | `FastAPI` · `TypeScript` · `React` · `LangChain` · `FAISS` |
+| **[FileInqui](https://github.com/trhariharasudhan/FileInqui)** | Intelligent document query platform for PDFs, Word docs, Excel sheets, and text files | `Python` · `NLP` · `Vector Search` · `Embeddings` |
+| **[AstroEscape](https://github.com/trhariharasudhan/AstroEscape)** | Offline 5-stage space-runner game packaged as a Chrome extension with Web Audio SFX | `JavaScript` · `HTML Canvas` · `Web Audio API` |
+
+</details>
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 💻 Languages & Web
-
+**Languages & Scripting**
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
   <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
 </p>
 
-### ⚙️ Backend & Databases
-
+**Backend, Web & Databases**
 <p>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/REST%20APIs-000000?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white" alt="Leaflet" />
 </p>
 
-### 🧠 AI & Automation
-
+**AI, Automation & Systems**
 <p>
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge&logo=openai&logoColor=white" alt="RAG" />
   <img src="https://img.shields.io/badge/FAISS-22D3EE?style=for-the-badge&logo=meta&logoColor=000000" alt="FAISS" />
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-8E44AD?style=for-the-badge&logo=openai&logoColor=white" alt="Prompt Engineering" />
-  <img src="https://img.shields.io/badge/Automation-10B981?style=for-the-badge&logo=python&logoColor=white" alt="Automation" />
-</p>
-
-### 🧰 Tools & Platforms
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=000000" alt="Linux" />
   <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
 </p>
 
 ---
 
-## ⚡ Current Focus
+## 📜 Experience & Certifications
 
-```text
-┌──────────────────────────────────────────────────────────────┐
-│  🤖 Local AI & Agent Workflows                              │
-│  Voice/text agents, local LLMs, system interaction          │
-│                                                              │
-│  ⚡ FastAPI & Backend Architecture                          │
-│  APIs, asynchronous services, modular backend systems       │
-│                                                              │
-│  🔄 Desktop & Browser Automation                            │
-│  Workflow optimization, automation tools, integrations     │
-│                                                              │
-│  🐳 Docker & PostgreSQL                                     │
-│  Containers, persistence, migrations, scalable setups      │
-│                                                              │
-│  🔒 Systems & Security Fundamentals                         │
-│  Linux, networking, troubleshooting, security basics        │
-└──────────────────────────────────────────────────────────────┘
+| Area | Highlights |
+|---|---|
+| **Technical Support (Lenovo Project)** | 9 months at Skypro Technologies (Bengaluru) · ~80 tickets/month · Hardware, BIOS, OEM diagnostics & Windows recovery · **103 Lenovo & Motorola product certs** |
+| **Security & Cloud Certs** | **Cisco** Security Operations (SOC) · **Microsoft** Azure & M365 Cloud Support · **AWS** Cloud & IT Fundamentals |
+| **Automation & Support Certs** | **Google** IT Automation with Python · **IBM** Technical Support · **Infosys Springboard** AI, NLP & GPT Basics |
+
+---
+
+## 🤝 Let's Connect
+
+- 🌐 **Portfolio & Case Studies:** [trhariharasudhanportfolio.vercel.app](https://trhariharasudhanportfolio.vercel.app)
+- ⚡ **Small Business IT & Automation:** [trident-tech.vercel.app](https://trident-tech.vercel.app)
+- 💼 **LinkedIn:** [linkedin.com/in/trhariharasudhan](https://www.linkedin.com/in/trhariharasudhan)
+- 📧 **Email:** [trhariharasudhan@gmail.com](mailto:trhariharasudhan@gmail.com)
+
+<div align="center">
+  <sub>Learn by building, solve real problems, and improve one system at a time.</sub>
+</div>
